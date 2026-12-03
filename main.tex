@@ -1,10 +1,11 @@
 %-------------------------
-% Resume in Latex
+% Resume in LaTeX
 % Author : Atharva Manish Shivari
 %------------------------
 
-\documentclass[letterpaper,11pt]{article}
+\documentclass[letterpaper,10.5pt]{article}
 
+\usepackage[T1]{fontenc}
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
@@ -17,85 +18,77 @@
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{fontawesome5}
-\usepackage{multicol}
-\setlength{\multicolsep}{-3.0pt}
-\setlength{\columnsep}{-1pt}
 \input{glyphtounicode}
 
 \pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
+\fancyhf{}
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Adjust margins
+% Margins (clean 0.5in all around)
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{1.1in}
 
 \urlstyle{same}
-
 \raggedbottom
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-% Sections formatting
+% Section formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large\bfseries
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
 
-% Ensure that generate pdf is machine readable/ATS parsable
+% ATS parsable PDF
 \pdfgentounicode=1
 
 %-------------------------
 % Custom commands
 \newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
+  \item\small{#1}
 }
 
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-2pt}\item
+  \vspace{-1pt}\item
     \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & \textbf{\small #2} \\
-      \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
 }
 
 \newcommand{\resumeProjectHeading}[2]{
-    \item
-    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & \textbf{\small #2}\\
-    \end{tabular*}\vspace{-7pt}
+  \vspace{-1pt}\item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & \textbf{\small #2} \\
+    \end{tabular*}\vspace{-5pt}
 }
 
 \renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
-\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}, itemsep=4pt, topsep=2pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-4pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=1.5pt, topsep=3pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 
 \begin{document}
 
 %----------HEADING----------
 \begin{center}
-    {\Huge \scshape Atharva Shivari} \\ \vspace{5pt}
-    \small \raisebox{-0.1\height}\faPhone\ +91-9923922558 ~ 
-    \href{mailto:shivariatharva@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{shivariatharva@gmail.com}} ~ 
-    \href{https://linkedin.com/in/atharva-shivari/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/atharva-shivari}}  ~
-    \href{https://github.com/atharvashivari}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/atharva-shivari}}
-    \vspace{-8pt}
+    {\Huge \scshape Atharva Shivari} \\[4pt]
+    \small
+    \raisebox{-0.1\height}\faPhone\ +91-9923922558 \ $|$ \
+    \href{mailto:shivariatharva@gmail.com}{\raisebox{-0.15\height}\faEnvelope\ \underline{shivariatharva@gmail.com}} \ $|$ \
+    \href{https://linkedin.com/in/atharva-shivari/}{\raisebox{-0.15\height}\faLinkedin\ \underline{linkedin.com/in/atharva-shivari}} \ $|$ \
+    \href{https://github.com/atharvashivari}{\raisebox{-0.15\height}\faGithub\ \underline{github.com/atharvashivari}}
 \end{center}
-
+\vspace{-8pt}
 
 %-----------EDUCATION-----------
 \section{Education}
@@ -111,86 +104,70 @@
       {SSC; Percentage: 91.00\%}{2020}
   \resumeSubHeadingListEnd
 
-
 %-----------EXPERIENCE-----------
 \section{Experience}
   \resumeSubHeadingListStart
-
     \resumeSubheading
       {EY Global Delivery Services \& AICTE}{Feb 2025 -- Mar 2025}
       {Full Stack Web Development Intern}{Pune, India}
       \resumeItemListStart
-        \resumeItem{Completed an intensive internship focused on building modern web applications using the \textbf{MERN Stack} (MongoDB, Express.js, React.js, Node.js).}
-        \resumeItem{Designed and deployed dynamic full-stack applications featuring secure user authentication and responsive UIs.}
-        \resumeItem{Collaborated on project architecture, ensuring modular code structure and scalability for future enhancements.}
+        \resumeItem{Completed a 6-week internship developing web applications with the \textbf{MERN Stack} (MongoDB, Express.js, React.js, Node.js).}
+        \resumeItem{Built and integrated \textbf{REST APIs}, user authentication flows, and responsive UI components using modular coding practices.}
+        \resumeItem{Collaborated with peers to troubleshoot integration bugs, identify root causes across frontend--backend flows, and manage code via \textbf{Git}.}
       \resumeItemListEnd
-      
   \resumeSubHeadingListEnd
-\vspace{-12pt}
 
 %-----------PROJECTS-----------
 \section{Projects}
-    \vspace{-5pt}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{Automated Fluid Management (IoT)} $|$ \emph{C++ (Firmware), Python, AWS IoT Core}}{Jan 2024 -- Present}
-          \resumeItemListStart
-            \resumeItem{\textbf{Publication:} Published a research paper titled \textbf{"Review Paper On Automated Fluid Monitoring In Healthcare Using IoT"} detailing the system architecture.}
-            \resumeItem{Architected a \textbf{Master-Slave topology} using \textbf{ESP-NOW}, enabling multiple bedside nodes to communicate with a central gateway without Wi-Fi dependence.}
-            \resumeItem{Implemented secure data transmission to the cloud using \textbf{AWS IoT Core} certificates and MQTT protocols.}
-            \resumeItem{Programmed \textbf{ESP32 firmware} to process \textbf{HX711 Load Cell} data and trigger \textbf{Servo Motor} auto-cutoff mechanisms.}
-          \resumeItemListEnd
-          \vspace{-13pt}
-          
-      \resumeProjectHeading
-    {\textbf{ImpactLink - Crowdfunding Platform} $|$ \emph{React.js, Node.js, MongoDB, Redis, Razorpay, \href{https://impact-link-six.vercel.app}{Demo}}}{Aug 2024 -- Present}
-    \resumeItemListStart
-        \resumeItem{Engineered a high-concurrency crowdfunding platform utilizing a \textbf{Cache-Aside pattern with Redis}, reducing database read latency and ensuring high performance during traffic spikes.}
-        \resumeItem{Architected a secure payment engine using \textbf{Mongoose ACID Transactions} and Razorpay webhooks to guarantee 100\% data consistency between donation records and campaign funding goals.}
-        \resumeItem{Hardened application security by implementing multi-layered defense mechanisms, including \textbf{Helmet.js} for CSP, \textbf{Mongo-Sanitize} for injection prevention, and tiered rate-limiting.}
-        \resumeItem{Implemented comprehensive production observability by integrating \textbf{Sentry} for real-time error tracking and \textbf{Winston} for structured logging, significantly reducing Mean Time to Recovery (MTTR).}
-        \resumeItem{Streamlined user engagement using \textbf{BullMQ and Redis} for asynchronous background processing of transactional emails, ensuring a non-blocking main event loop.}
-    \resumeItemListEnd
-          
-    \resumeSubHeadingListEnd
-\vspace{-15pt}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{FinCore Ledger API} $|$ \emph{Java 21, Spring Boot, JPA, PostgreSQL, Postman} $|$ \href{https://github.com/atharvashivari/FinCore_Ledger_API}{\underline{GitHub}}}{2026}
+      \resumeItemListStart
+        \resumeItem{Built an append-only account and transaction \textbf{REST API} using a layered Controller--Service--Repository architecture, \textbf{BigDecimal} arithmetic, DTO validation, and centralized JSON error handling (\texttt{@RestControllerAdvice}).}
+        \resumeItem{Designed relational \textbf{PostgreSQL} tables (\texttt{accounts}, \texttt{transactions}) and implemented atomic transfers (\texttt{@Transactional}) with balance checks to guarantee data integrity and prevent partial updates.}
+        \resumeItem{Executed manual functional and edge-case API testing in \textbf{Postman} to verify HTTP status codes (\texttt{201}, \texttt{200}, \texttt{400}, \texttt{404}), invalid payloads, missing accounts, and insufficient-funds handling.}
+      \resumeItemListEnd
 
+    \resumeProjectHeading
+      {\textbf{FluidCare (Capstone Proj)} $|$ \emph{Django, PostgreSQL, React.js, MQTT (TLS), ESP32}}{Sep 2025 -- Jun 2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Publication:} Co-authored \emph{"FluidCare: Automated Fluid Management in Healthcare Using IoT"} in IJSREM (Jun 2026, DOI: 10.55041/IJSREM65439), documenting system architecture and calibration analysis.}
+        \resumeItem{Collaborated in a 4-member team on a real-time monitoring system linking ESP32/HX711 load-cell nodes via \textbf{ESP-NOW} and \textbf{MQTT (TLS)} to a relational \textbf{Django/PostgreSQL} backend and React dashboard.}
+        \resumeItem{Contributed to prototype testing, calibration validation across 7,855 samples ($R^2 = 0.9995$, RMSE = 3.47 g), and root-cause analysis of prototype limitations (refill detection and gateway node limits).}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
 
-%-----------PROGRAMMING SKILLS-----------
+%-----------TECHNICAL SKILLS-----------
 \section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{Languages}{: C++, JavaScript (ES6+), Python, Java, SQL, HTML5/CSS3} \\
-     \textbf{Frameworks}{: React.js, Node.js, Express.js, MongoDB, Django REST Framework, Tailwind CSS, GSAP} \\
-     \textbf{Tools}{: Git/GitHub, VS Code, Postman, IoT Hardware (ESP32, Sensors), AWS IoT Core} \\
-     \textbf{Core Concepts}{: Data Structures \& Algorithms, OOPs, DBMS, System Design, Distributed Systems}
-    }}
- \end{itemize}
- \vspace{-16pt}
+  \begin{itemize}[leftmargin=0.0in, label={}, itemsep=2pt, topsep=2pt]
+    \small
+    \item{\textbf{Languages:} Java, Python, SQL, C, C++, JavaScript, HTML5/CSS3}
+    \item{\textbf{Frameworks \& Databases:} Spring Boot, Spring Data JPA, PostgreSQL, React.js, Node.js, Express.js, MongoDB}
+    \item{\textbf{Tools \& Workflow:} Git/GitHub, Postman, Maven, VS Code, AI Code Assistants \& Agents}
+    \item{\textbf{Core Concepts:} OOPs, REST APIs \& Web Services, Relational Databases (SQL), Data Structures \& Algorithms, Software Testing Concepts, Cloud \& DevOps Fundamentals (CI/CD)}
+  \end{itemize}
+  \vspace{-4pt}
 
-
-%-----------LEADERSHIP & ACHIEVEMENTS---------------
+%-----------LEADERSHIP & ACHIEVEMENTS-----------
 \section{Leadership \& Achievements}
-    \resumeSubHeadingListStart
-        \resumeProjectHeading
-          {\textbf{Event Management Co-Lead} $|$ \emph{Google Developer Group (GDG) ZCOER}}{2024 -- 2025}
-          \resumeItemListStart
-            \resumeItem{Orchestrated technical events and workshops, fostering a coding culture among 100+ students.}
-          \resumeItemListEnd
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Event Management Co-Lead} $|$ \emph{Google Developer Group (GDG) ZCOER}}{2024 -- 2025}
+      \resumeItemListStart
+        \resumeItem{Coordinated cross-functional student teams to deliver technical workshops and coding events for 100+ participants.}
+      \resumeItemListEnd
 
-        \resumeProjectHeading
-          {\textbf{Social Volunteer} $|$ \emph{Bhumi Foundation}}{2023 -- 2025}
-          \resumeItemListStart
-             \resumeItem{Led fundraising and social service initiatives focused on child development and education.}
-          \resumeItemListEnd
-          
-        \resumeProjectHeading
-          {\textbf{Fashion Show Club} $|$ \emph{ZCOER}}{2022 -- 2023}
-          \resumeItemListStart
-             \resumeItem{Collaborated with team members to organize and present fashion shows, enhancing creativity and teamwork skills.}
-          \resumeItemListEnd
-          
-    \resumeSubHeadingListEnd
+    \resumeProjectHeading
+      {\textbf{Social Volunteer} $|$ \emph{Bhumi Foundation}}{2023 -- 2025}
+      \resumeItemListStart
+        \resumeItem{Took ownership of fundraising and community outreach initiatives supporting child education and development.}
+      \resumeItemListEnd
 
+    \resumeProjectHeading
+      {\textbf{Fashion Show Club} $|$ \emph{ZCOER}}{2022 -- 2023}
+      \resumeItemListStart
+        \resumeItem{Collaborated with cross-functional teams to plan and present campus events, strengthening communication and coordination.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
 
 \end{document}
